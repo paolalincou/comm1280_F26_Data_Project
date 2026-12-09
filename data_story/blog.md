@@ -10,23 +10,23 @@ We used three main datasets: the [New York Times college COVID-19 dataset](https
 
 The COVID-19 dataset contained 1,948 college records dated May 26, 2021. We cleaned the data by removing duplicates, missing essential values and negative case counts. The original dataset contained 708,173 reported cases, with an average of approximately 364 cases per record and a median of 114.5. This suggests that a relatively small number of colleges with high case counts pulled the average upward.
 
-![Distribution of cases](case_distribution.png)
+![Distribution of cases](../outputs/case_distribution.png)
 
 ## Campus size: Why bigger numbers do not always mean greater risk
 
-![Colleges with the most reported cases](top_colleges.png)
+![Colleges with the most reported cases](../outputs/top_colleges.png)
 
 Some universities reported substantially more cases than others. However, larger universities may naturally report more cases simply because they have more people. State totals can also reflect how many colleges are included in each state. These charts describe differences in reported case counts, but we did not independently calculate a correlation between enrollment and case counts. Campus size is therefore a possible explanation, not a confirmed statistical finding.
 
-![State totals](top_states.png)
+![State totals](../outputs/top_states.png)
 
-![State averages](state_averages.png)
+![State averages](../outputs/state_averages.png)
 
 ## Does campus housing explain the difference?
 
 The housing dataset contained 693 records. Matching colleges by name produced a merged table of 472 records. To make colleges more comparable, we calculated housing capacity as a percentage of total enrollment and reported COVID-19 cases per 1,000 enrolled students.
 
-![Housing capacity versus reported cases](housing_vs_cases.png)
+![Housing capacity versus reported cases](../outputs/housing_vs_cases.png)
 
 The scatterplot does not show a strong, clear relationship. As housing capacity increases, reported case rates remain widely scattered. This does not provide strong visual support for our hypothesis. We did not calculate a numerical correlation or significance test for this comparison.
 
@@ -36,7 +36,7 @@ For our third dataset, we collected daily average temperatures in Fahrenheit fro
 
 We initially matched 1,908 universities. After excluding 313 records without usable temperature or 2021 case values, our final weather analysis included 1,595 universities.
 
-![Average temperature versus reported COVID-19 cases in 2021](weather_vs_cases.png)
+![Average temperature versus reported COVID-19 cases in 2021](../outputs/weather_vs_cases.png)
 
 We calculated a Pearson correlation coefficient of **0.0456**, indicating an extremely weak positive linear relationship between average temperature and reported 2021 COVID-19 cases. The scatterplot shows no clear linear trend. Our hypothesis that colder universities would report more cases was therefore not supported by this analysis.
 

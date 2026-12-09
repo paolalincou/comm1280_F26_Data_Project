@@ -2,7 +2,7 @@
 
 This folder presents our data story about campus housing capacity, historical temperatures and reported COVID-19 cases across American universities.
 
-- [blog.md](blog.md): Standalone data blog explaining our research question, methods, visualizations, findings and limitations.
+- [blog.md](../data_story/blog.md): Standalone data blog explaining our research question, methods, visualizations, findings and limitations.
 - [dashboard.html](dashboard.html): Creative visual output summarizing the findings through key statistics and charts.
 - `top_colleges.png`: Ten colleges with the highest reported case counts.
 - `top_states.png`: Ten states with the highest total reported college cases.
