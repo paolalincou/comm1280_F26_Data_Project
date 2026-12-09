@@ -1,13 +1,17 @@
-# COMM1280 Final Data Project — Outputs
+# Data Story
 
-This folder presents our data story about campus housing capacity and reported COVID-19 cases across American universities.
+Our research explores how campus size, housing capacity and temperature relate to reported COVID-19 cases across American universities.
 
-- [blog.md](blog.md): Standalone data blog explaining our research question, methods, visualizations, findings and limitations.
-- [dashboard.html](dashboard.html): Creative visual output summarizing the findings through key statistics and charts.
-- `top_colleges.png`: Ten colleges with the highest reported case counts.
-- `top_states.png`: Ten states with the highest total reported college cases.
-- `case_distribution.png`: Distribution of reported college case counts.
-- `state_averages.png`: States with the highest average reported cases per college record.
-- `housing_vs_cases.png`: Scatterplot comparing housing capacity relative to enrollment with reported cases per 1,000 enrolled students.
+[Read our data story](blog.md)
 
-Open the blog on GitHub or open the dashboard in a web browser. Keep all files together so the charts display correctly.
+## Main Findings
+
+**Campus size:** Larger universities may report more cases because they have more students.
+
+**Housing capacity:** There is no clear visual relationship between housing capacity and reported cases per 1,000 students.
+
+**Weather:** Average temperature shows almost no linear relationship with reported COVID-19 cases. The correlation coefficient is 0.0456.
+
+Other factors such as student behavior, dormitory density, university policies and health services may help explain differences between universities.
+
+All supporting graphs are available in the [outputs folder](../outputs).

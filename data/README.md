@@ -1,28 +1,29 @@
-# Data Files for COMM1280 Final Data Project
+# Data
 
-This folder contains the datasets and data preparation notebooks used to examine the relationship between campus size, housing capacity, weather and reported COVID-19 cases across universities in the United States.
+This folder contains the data used to explore how campus size, housing capacity and temperature relate to reported COVID-19 cases across American universities.
 
-## Raw Data
+## Original Data
 
-- **colleges.txt:** Original college COVID-19 data from The New York Times, containing reported cases across universities, geographic information and university identification numbers.
-- **hd2020.csv:** University location data from IPEDS, containing institution names, identification numbers, cities, states, latitudes and longitudes. This dataset was used to match universities with historical weather data.
+**colleges.txt:** Original COVID-19 data from The New York Times containing reported cases across universities.
+
+**hd2020.csv:** IPEDS university data containing institution names, identification numbers and geographic coordinates.
 
 ## Cleaned Data
 
-- **college_covid_cleaned.csv:** Cleaned version of the original COVID-19 dataset used to compare reported cases across universities and states.
-- **college_weather.csv:** Combined university COVID-19 and historical temperature dataset using weather data from Open-Meteo. After excluding missing values, 1,595 universities were included in the final temperature analysis.
+**college_covid_cleaned.csv:** Cleaned COVID-19 data used to compare reported cases across universities and states.
 
-## Jupyter Notebooks
+**college_weather.csv:** Combined COVID-19 and historical temperature data from Open-Meteo used for our weather analysis.
 
-- **DATA SET 1.ipynb:** Initial exploration and analysis of reported COVID-19 cases across universities.
-- **UpdatedCode.ipynb:** Updated data analysis notebook used to explore university COVID-19 cases, housing capacity and enrollment.
+## Notebooks
+
+**DATA SET 1.ipynb:** Initial exploration of college COVID-19 cases.
+
+**UpdatedCode.ipynb:** Analysis of reported cases, campus housing capacity and student enrollment.
 
 ## Data Sources
 
-- [The New York Times College COVID-19 Dataset](https://github.com/nytimes/covid-19-data/tree/master/colleges)
-- [IPEDS University Data](https://nces.ed.gov/ipeds/)
-- [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api)
+[The New York Times](https://github.com/nytimes/covid-19-data/tree/master/colleges)
 
-Together, these datasets help us explore how university characteristics and environmental conditions relate to reported COVID-19 cases.
+[IPEDS](https://nces.ed.gov/ipeds/)
 
-
+[Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api)

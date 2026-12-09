@@ -1,10 +1,13 @@
-# Data Analysis for COMM1280 Final Data Project
+# Data Analysis
 
-- `UpdatedCode.ipynb`: COVID-19 distributions, state comparisons, and campus housing capacity versus reported cases per 1,000 enrolled students.
-- `Weather_Analysis.ipynb`: IPEDS location matching, Open-Meteo historical temperatures, correlation and scatterplot.
+This folder contains the code and statistical analyses used throughout our research project.
 
-## Findings
-The weather analysis matched 1,908 colleges; 1,595 had complete analysis values. Average temperature from January 1 to May 26, 2021 had an extremely weak positive correlation with reported 2021 cases (r = 0.0456). Housing capacity also showed no clear strong pattern in the original scatterplot. Neither analysis establishes causation. Weather comparisons use raw counts, and enrollment, reporting practices and missing values are limitations.
+## COVID-19 and Housing Analysis
 
-## Running the notebooks
-Keep the notebooks in `analysis/` and the datasets in `../data/`. The housing input is expected at `../data/raw/campus-beds (1).csv`; adjust if your actual filename differs. The weather notebook uses `../data/clean/college_weather.csv`, saved during the original weather collection. The redundant third-source merge in the original notebook was removed because it reused COVID data.
+Examines reported COVID-19 cases across universities and states. It also compares campus housing capacity with reported cases per 1,000 enrolled students.
+
+## Weather Analysis
+
+Combines university COVID-19 data with historical temperature data from Open-Meteo. The analysis includes a scatterplot and a correlation calculation across 1,595 universities.
+
+These analyses help us understand how university characteristics and environmental conditions relate to reported COVID-19 cases.
