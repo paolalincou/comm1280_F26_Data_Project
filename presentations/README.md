@@ -1,24 +1,15 @@
-## Presentations for COMM1280 Final Data Project
+# Project Presentations
 
-* This folder should contain the subfolders and files for your project presentation.
+This folder contains two presentations showing the development of our research project, *How Likely Are College Students to Contract Airborne Diseases?*
 
-### Initial Presentation
+## Initial Presentation
 
-* The presentation should have 3-5 slides that cover:
-  1. What is your research question and hypothesis?
-  2. What data are you using, how did you collect it and what are its dimensions?
-  3. What are your planned analyses and/or any initial findings.
+Introduces our research questions about respiratory infections among college students, focusing on dormitory living, academic schedules and class attendance. It presents the University of Cambridge's Freshers' Flu Study, which includes 1,076 student survey responses, and outlines our initial plans for data visualization, comparative analysis and linear regression.
 
-### Progress Update Presentation
+## Progress Update Presentation
 
-* The presentation should have 5-8 slides that cover:
-  1. What is your research question and hypothesis?
-  2. What data did you use, how did you acquire and clean it and what are its dimensions?
-  3. What analyses did you carry out?
-  4. What are your key findings so far?
-  5. Next steps before final submission.
+Expands our research to examine campus size, housing capacity and climate as potential factors influencing airborne disease transmission. It introduces additional datasets, presents graphs comparing reported COVID-19 cases across universities and states, and explores the relationship between housing capacity and reported COVID-19 cases per 1,000 students.
 
-
-* Update this README file to describe the presentations.
+This presentation was completed before our historical weather analysis. The completed weather analysis and final findings are available in our data story and analysis notebooks.
 
 
